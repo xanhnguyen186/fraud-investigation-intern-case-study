@@ -48,7 +48,7 @@ if __name__ == "__main__":
     path = Path(__file__).resolve().parents[1] / "data" / "transactions.csv"
     df = analyse(pd.read_csv(path))
     print(f"Validation complete. Checked {len(df)} transactions.")
-    print("Invalid atitude:", df.loc[~df.valid_latitude, "transaction_id"].tolist() or "None")
+    print("Invalid latitude:", df.loc[~df.valid_latitude, "transaction_id"].tolist() or "None")
     print("Invalid longitude:", df.loc[~df.valid_longitude, "transaction_id"].tolist() or "None")
     print("Invalid IP address:", df.loc[~df.valid_ip, "transaction_id"].tolist() or "None")
 
