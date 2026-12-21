@@ -69,6 +69,9 @@ python src/new_signal_rule.py
 python -m unittest discover -s tests -v
 ```
 
+## Supporting Data
+
+`data/location_lookup.csv` contains manually collected geographical and IP lookup results used during the investigation. It is provided for reference and is not required to run the scripts.
 ---
 
 All commands should be run from the repository root. Results are displayed directly in the terminal.
