@@ -69,14 +69,6 @@ python src/new_signal_rule.py
 python -m unittest discover -s tests -v
 ```
 
-## 5. Adding New Transactions
-
-Append new transactions to `data/transactions.csv`, keeping the original column names and timestamp format (`YYYY-MM-DD HH:MM`, GMT+7).
-
-Rerun the commands above to process the updated data.
-
 ---
 
 All commands should be run from the repository root. Results are displayed directly in the terminal.
-
-Part 3 is design-only and is included in the report. No additional setup or API keys are required.
