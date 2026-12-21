@@ -1,6 +1,7 @@
 # Intern Case Study — Account Takeover at GeoTech
 
 This repository contains the Python scripts, SQL query, unit tests and supporting data for the case study.
+Python 3 and the SQLite command-line tool are required to run the code.
 
 The full analysis and findings are available in the [report](docs/report.pdf).
 
